@@ -1,6 +1,6 @@
 ---
 layout: project
-title: Thermodynamics Portfolio
+title: Fluids Dissection
 description: Thermodynamic Analysis of a Brazed Plate Heat Exchanger (SWEP B10Hx20)
 image: /assets/images/function-graph.png
 image2: /assets/images/old-radio.png
