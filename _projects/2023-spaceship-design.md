@@ -40,9 +40,9 @@ Here, h is the handle width, b is the thickness, T is the applied torque, and a 
 | Crack growth safety factor | 1.06 | ≥ 2 |
 | Fatigue safety factor | 4.22 | ≥ 1.5 |
 
-![Baseline normal stress](/assets/images/wrench-baseline-normal-stress.png)
+![Baseline normal stress](/fa25-portfolio-jackie-mon20/assets/images/wrench-baseline-normal-stress.png)
 
-![Baseline deformation](/assets/images/wrench-baseline-deformation.png)
+![Baseline deformation](/fa25-portfolio-jackie-mon20/assets/images/wrench-baseline-deformation.png)
 
 | FEM result | Value |
 | --- | ---: |
@@ -67,9 +67,9 @@ The FEM deformation was approximately 10.1% higher than the analytical predictio
 
 #### CAD Model and Design Iterations
 
-![Improved CAD model](/assets/images/wrench-final-cad.png)
+![Improved CAD model](/fa25-portfolio-jackie-mon20/assets/images/wrench-final-cad.png)
 
-![Dimensioned CAD model](/assets/images/wrench-final-dimensions.png)
+![Dimensioned CAD model](/fa25-portfolio-jackie-mon20/assets/images/wrench-final-dimensions.png)
 
 I first changed the material to D6AC steel while retaining the original geometry. This improved fracture resistance, but the deflection requirement was not met. I then reduced the handle width to 0.34 in and locally widened the head to accommodate the square drive.
 
@@ -106,15 +106,15 @@ I selected D6AC quenched and tempered low alloy steel because it offered higher 
 
 #### Loads and Boundary Conditions
 
-![Loading and boundary conditions schematic](/assets/images/wrench-boundary-conditions.svg)
+![Loading and boundary conditions schematic](/fa25-portfolio-jackie-mon20/assets/images/wrench-boundary-conditions.svg)
 
 The upper 0.40 in of the drive was constrained and a transverse force of 37.5 lbf was applied at the load point. The schematic represents the intended loading and constraints. Young's modulus and Poisson's ratio were used in the linear elastic ANSYS model.
 
 #### FEM Normal Stress and Deformation
 
-![Final normal stress contour](/assets/images/wrench-final-normal-stress.png)
+![Final normal stress contour](/fa25-portfolio-jackie-mon20/assets/images/wrench-final-normal-stress.png)
 
-![Final deformation contour](/assets/images/wrench-final-deformation.png)
+![Final deformation contour](/fa25-portfolio-jackie-mon20/assets/images/wrench-final-deformation.png)
 
 | FEM result | Value |
 | --- | ---: |
@@ -127,15 +127,15 @@ The upper 0.40 in of the drive was constrained and a transverse force of 37.5 lb
 
 #### Mesh Convergence
 
-![Deformation convergence](/assets/images/wrench-deformation-convergence.png)
+![Deformation convergence](/fa25-portfolio-jackie-mon20/assets/images/wrench-deformation-convergence.png)
 
 The deformation converged after one refinement, changing from 1.0365 to 1.0389 in. The reported change of 0.23211% was below the 5% allowable change. The converged deformation exceeded the 1-inch target.
 
-![Normal stress convergence](/assets/images/wrench-stress-convergence.png)
+![Normal stress convergence](/fa25-portfolio-jackie-mon20/assets/images/wrench-stress-convergence.png)
 
 The maximum normal stress did not converge, increasing from 96.350 ksi to 244.41 ksi across four solutions. The last reported change was 28.729%. This suggests a possible stress singularity near the drive or idealized constraint, but this explanation has not been verified.
 
-![Handle normal stress path](/assets/images/wrench-final-stress-path.png)
+![Handle normal stress path](/fa25-portfolio-jackie-mon20/assets/images/wrench-final-stress-path.png)
 
 The maximum normal stress along the handle path was 58.689 ksi, approximately 5.8% below the analytical prediction. This supports the beam approximation away from the drive but does not establish global stress convergence.
 
@@ -146,7 +146,7 @@ The maximum normal stress along the handle path was 58.689 ksi, approximately 5.
 | Crack growth SF | 2.28 | 2.17 | ≥ 2 |
 | Fatigue SF | 1.96 | 1.87 | ≥ 1.5 |
 
-![Final equivalent stress](/assets/images/wrench-final-equivalent-stress.png)
+![Final equivalent stress](/fa25-portfolio-jackie-mon20/assets/images/wrench-final-equivalent-stress.png)
 
 The equivalent stress contour shows a localized peak of 167.81 ksi near the drive. The simplified normal-stress safety factors are preliminary; the nonconverged global stress and multiaxial loading prevent verification of the complete wrench. The 220 ksi strength input must also be confirmed as yield strength before claiming compliance with the yield requirement.
 
