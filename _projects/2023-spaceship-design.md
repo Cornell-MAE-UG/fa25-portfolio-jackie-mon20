@@ -16,7 +16,7 @@ The objective of this project was to design a horizontally indicating torque wre
 
 ### 5.1.1 Results
 
-![Baseline CAD model](/assets/images/wrench-baseline-cad.png)
+![Baseline CAD model](/fa25-portfolio-jackie-mon20/assets/images/wrench-baseline-cad.png)
 
 The baseline M42 steel handle had a width of 0.45 in and a thickness of 0.50 in. I modeled it as a rectangular cantilever beam with a transverse load of 37.5 lbf.
 
